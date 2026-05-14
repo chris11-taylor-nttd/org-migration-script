@@ -63,7 +63,7 @@ def main(repo_name_prefix: str = "tf-") -> int:
 
     user_choice = None
     while str(user_choice).lower().strip() not in ["y", "n"]:
-        user_choice = input("Apply permissions to repositories? [y/n]: ").lower().strip()
+        user_choice = input(f"Apply permissions to {len(all_repositories)} repositories? [y/n]: ").lower().strip()
         if user_choice == "n":
             logger.error("Aborted!")
             return 1   
